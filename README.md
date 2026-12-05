@@ -1,68 +1,133 @@
-[![MasterHead](https://mir-s3-cdn-cf.behance.net/project_modules/fs/54b6c068097599.5b50bca476b9b.gif)]()
+<div align="center">
 
-<h1 align="center">Hi 🌏, I'm Arkapravo Roy</h1>
-<h3 align="center">AI Engineer | Tech Leader | Backend developer</h3>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Developer coding animation"/>
 
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/ko7twHhomhk8E/giphy.gif">
+# ✨ Hi, I'm Arkapravo Roy
 
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=aroy-data001&label=Profile%20views&color=green&style=flat" alt="aroy-data001" />
-</p>
+### CSE Student | Aspiring Data Engineer | AI & Backend Developer
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+data-driven+applications;Exploring+Data+Engineering+%26+AI;Python+%7C+SQL+%7C+Databricks+%7C+FastAPI;Learning+by+building+real+projects" alt="Typing SVG"/>
 
-### 🚀 About Me
+[![Profile Views](https://komarev.com/ghpvc/?username=aroy-data001&label=Profile%20Views&color=0e75b6&style=flat)](https://github.com/aroy-data001)
 
-- 💻 I’m currently focused on **Full-stack AI Engineering** using **Python**, **FastAPI**, **PostgreSQL**
-- 📱 Currently working on the project based on **Data Warehousing**
-- 🎨 Passionate about designing intuitive UIs with **Figma**, **Canva**, and **Adobe tools**
-- 📚 Always eager to learn, experiment, and collaborate on tech-driven ideas
-- 📫 Reach me at [**darklordxdlm10@gmail.com**](mailto:darklordxdlm10@gmail.com)
+</div>
 
 ---
 
-### 🌐 Connect With Me
+## 💫 About Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/arkapravo-roy-7067442b6" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="30"/></a>
-  <a href="https://www.instagram.com/_.je_suis_arka._/" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" height="30"/></a>
-</p>
-
----
-
-### 🧠 Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css" />
-</p>
+- 🎓 Computer Science and Engineering student at **Government College of Engineering and Ceramic Technology (GCECT)**.
+- 🧱 Interested in building reliable **data pipelines, data warehouses, and backend systems**.
+- 🐍 Working with **Python and SQL**, with hands-on experience across data engineering tools.
+- ☁️ Exploring **Databricks, Apache Airflow, and Snowflake** for data-intensive workflows.
+- ⚙️ Learning **FastAPI** and AI application development to build practical backend-powered applications.
+- 🚀 I learn by building projects, experimenting with tools, and improving systems step by step.
 
 ---
 
-### 🛠️ Tools & Tech
+## 🌐 Connect With Me
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,aws,firebase,git,github,sqlite,figma,photoshop,canva" />
-</p>
+<div align="center">
 
----
+<a href="https://www.linkedin.com/in/arkapravo-roy-7067442b6">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:arkapravoroylm10@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+<a href="https://github.com/aroy-data001">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aroy-data001&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aroy-data001&layout=donut-vertical&theme=radical&langs_count=10&hide_border=true" alt="Top Languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aroy-data001&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 📌 Current Goals
-
-- Build efficient ETL/ELT pipelines
-- Build pipelines using **PySpark** and automate them using **Apache Airflow**
-- Improve UI/UX skills via **Canva, Figma, and Adobe Suite**
-- Collaborate more through **open-source projects**
+</div>
 
 ---
 
-> _“Stay curious, keep building, and always push the boundaries of what you can do.”_
+## 💻 Tech Stack
+
+### Languages
+<div align="left">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+</div>
+
+### Data Engineering & Databases
+<div align="left">
+
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+
+</div>
+
+### Backend, AI & Development Tools
+<div align="left">
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
+
+---
+
+
+## Featured Projects
+
+### 1. AskMeAI — AI-Powered Interactive Portfolio
+
+An LLM-powered conversational portfolio that lets recruiters and interviewers explore my professional background through natural-language questions. It uses resume information as its knowledge source and includes intent detection, PDF resume extraction, structured resume data, streaming responses, and an experimental resume–job description evaluation workflow.
+
+**Tech:** Python, Groq API, Qwen, FastAPI, Pydantic, PyPDF
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aroy-data001/AskMeAI)
+
+### 2. Cardiac Risk Monitoring System
+
+A project focused on monitoring health-related data and identifying potentially unusual patterns using data processing and predictive analytics.
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aroy-data001/cardiac-risk-monitoring-system)
+
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+![](https://github-readme-stats.shion.dev/api?username=aroy-data001&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+
+![](https://streak-stats.demolab.com/?user=aroy-data001&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=aroy-data001&theme=tokyonight&hide_border=true&layout=compact)
+
+</div>
+
+---
+
+## ✨ Currently Exploring
+
+- Designing dependable ETL/ELT pipelines.
+- Working with distributed data processing and **PySpark**.
+- Orchestrating data workflows with **Apache Airflow**.
+- Building APIs with **FastAPI**.
+- Developing practical AI-powered applications.
+
+---
+
+<div align="center">
+
+### "Build things that work. Understand how they work. Then make them better."
+
+*Always learning. Always building.*
+
+</div>
